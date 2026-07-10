@@ -1,0 +1,554 @@
+**************************************** GFG-1****************************************
+
+import java.util.*;                       public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner (System.in);    
+	    int n=sc.nextInt();
+	    for(int i=1;i<=n;i++){                           
+	        for(int j=1;j<=n;j++){ 
+	            if(i==1||i==n||j==1||j==n){
+	                System.out.print("*");}
+	                else{
+	                    System.out.print(" ");
+	                }
+	            }
+	           System.out.println(); 
+	        }
+	   
+	}       
+}   
+
+******
+*    *
+*    *
+*    *
+*    *
+******
+
+
+ ***********************************************************GFg-3*********************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);                                
+	  int n=sc.nextInt();
+	  for(int i=1;i<=n;i++){
+	      for(int j=1;j<=i;j++){
+	          System.out.print(j+" ");
+	      }
+	      System.out.println();
+	  }
+ }	    
+}     
+ 
+
+
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5 
+1 2 3 4 5 6 
+***********************************************GFg-4********************************************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);
+	  int n=sc.nextInt();
+	  for(int i=n;i>=1;i--){
+	      for(int j=1;j<=i;j++){
+	          System.out.print(j+" ");
+	      }
+	      System.out.println();
+	  }
+ }	    
+}   
+
+1 2 3 4 5 6 
+1 2 3 4 5 
+1 2 3 4 
+1 2 3 
+1 2 
+1 
+****************************************GFG-2********************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);
+	  int n=sc.nextInt();
+	  int i;
+	  int j;
+	  for(i=1;i<=n;i++){
+	      for(j=1;j<=n-i;j++){
+	          System.out.print(" ");
+	      }
+	      for(j=1;j<=i;j++){
+	          System.out.print(i+" ");
+	      }
+	      
+	      System.out.println();
+	  }
+ }	    
+}
+
+     1 
+    2 2 
+   3 3 3 
+  4 4 4 4 
+ 5 5 5 5 5 
+6 6 6 6 6 6 
+*************************************GFG-5***********************************************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);
+	  int n=sc.nextInt();
+	  int i;
+	  int j;
+	  int num=1;
+	  for(i=1;i<=n;i++){
+	      for(j=1;j<=i;j++){
+	          System.out.print(num+" ");
+	          num++;
+	      }
+	      
+	      System.out.println();
+	  }
+ }	    
+}   
+
+
+1 
+2 3 
+4 5 6 
+7 8 9 10 
+11 12 13 14 15 
+16 17 18 19 20 21 
+*******************************GFG-6**************************************************************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);
+	  int n=sc.nextInt();
+	  int i;
+	  int j;
+	  for(i=1;i<=n;i++){
+	      for(j=1;j<=i;j++){
+	        if ((i + j)%2== 0) {
+	             System.out.print(1+" ");
+	      }
+	      else{
+	          System.out.print(0+" ");
+	      }
+	      }  
+	      System.out.println();
+	  }
+ }	    
+}
+
+1 
+0 1 
+1 0 1 
+0 1 0 1 
+1 0 1 0 1 
+0 1 0 1 0 1 
+**************************************************GFG-7*******************************************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);
+	  int n=sc.nextInt();
+	  int i;
+	  int j;
+	  for(i=1;i<=n;i++){
+	      for(j=1;j<=2*(n-i);j++){
+	          System.out.print(" ");
+	      }
+	      for(j=i;j>=1;j--){
+	          System.out.print(j+" ");
+	      }
+	      for(j=2;j<=i;j++){
+	           System.out.print(j + " ");
+	      }
+	          
+	      System.out.println();
+	  }
+ }	    
+}
+
+          1 
+        2 1 2 
+      3 2 1 2 3 
+    4 3 2 1 2 3 4 
+  5 4 3 2 1 2 3 4 5 
+6 5 4 3 2 1 2 3 4 5 6 
+******************************************GFG-8**************************************************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);
+	  int n=sc.nextInt();
+	  int i;
+	  int j;
+	  for(i=1;i<=n;i++){
+	      for(j=1;j<=(n-i);j++){
+	          System.out.print(" ");
+	      }
+	      for(j=1;j<=n;j++){
+	          System.out.print("*");
+	      }
+	       
+	      System.out.println();
+	  }
+ }	    
+}     
+
+     ******
+    ******
+   ******
+  ******
+ ******
+******
+****************************gfg-9**************************************************
+import java.util.*;
+public class Main
+{
+ public static void main(String[] args) {
+	  Scanner sc=new Scanner (System.in);
+	  int n=sc.nextInt();
+	  int i;
+	  int j;
+	  for(i=1;i<=n;i++){
+	      for(j=1;j<=(n-i);j++){
+	          System.out.print(" ");
+	      }
+	      for(j=1;j<=2*i-1;j++){
+	          System.out.print("*");
+	      }
+	       
+	      System.out.println();
+	  }
+	  for(i=n-1;i>=1;i--){
+	      for(j=1;j<=(n-i);j++){
+	          System.out.print(" ");
+	      }
+	      for(j=1;j<=2*i-1;j++){
+	          System.out.print("*");
+	      }
+	       
+	      System.out.println();
+	  }
+ }	    
+}
+
+     *
+    ***
+   *****
+  *******
+ *********
+***********
+ *********
+  *******
+   *****
+    ***
+     *
+**************************hollow triangle***********************************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=1;i<=n;i++){
+	    for(j=1;j<=n;j++){
+	        if((j>=i)&&(i+j<=n+1)||(j<=i)&&(i+j>=n+1)){
+	            System.out.print("*");
+	        }
+	        else{
+	           System.out.print(" ");
+	        }
+	    }
+	    System.out.println();
+	    
+	}
+	}
+}
+**************************************butter fly pattern for only odd numbers ***********************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=1;i<=n;i++){
+	    for(j=1;j<=n;j++){
+	        if((i>=j)&&(i+j<=n+1)||(i<=j)&&(i+j>=n+1)){
+	            System.out.print("*");
+	        }
+	        else{
+	           System.out.print(" ");
+	        }
+	    }
+	    System.out.println();
+	    
+	}
+	}
+} 
+**************************************gfg-11********************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=1;i<=n;i++){
+	    for(j=1;j<=n;j++){
+	       System.out.print("*");
+	    }
+	    System.out.println();
+	    
+	}
+	}
+} 
+
+******
+******
+******
+******
+******
+******
+****************************gfg-12************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=1;i<=n;i++){
+	    for(j=1;j<=i;j++){
+	       System.out.print("*");
+	    }
+	    System.out.println();
+	    
+	}
+	}
+}
+*
+**
+***
+****
+*****
+******
+*********************************gfg-13**************************************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=n;i>=1;i--){
+	    for(j=1;j<=i;j++){
+	       System.out.print("*");
+	    }
+	    System.out.println();
+	    
+	}
+	}
+}
+
+******
+*****
+****
+***
+**
+*
+*******************************gfg-14**********************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=1;i<=n;i++){
+	    for(j=1;j<=n-i;j++){
+	       System.out.print(" ");
+	    }
+	    for(j=1;j<=i;j++){
+	       System.out.print("*"); 
+	    }
+	    System.out.println();
+	    
+	}
+	}
+}
+
+     *
+    **
+   ***
+  ****
+ *****
+****** 
+
+******************************gfg-15*********************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=n;i>=1;i--){
+	    for(j=1;j<=n-i;j++){
+	       System.out.print(" ");
+	    }
+	    for(j=1;j<=i;j++){
+	       System.out.print("*"); 
+	    }
+	    System.out.println();
+	    
+	}
+	}
+}
+
+******
+ *****
+  ****
+   ***
+    **
+     *
+***************************************gfg-17***********************************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=1;i<=n;i++){
+	    for(j=1;j<=n-i;j++){
+	       System.out.print(" ");
+	    }
+	    for(j=1;j<=i;j++){
+	       System.out.print("* "); 
+	    }
+	    System.out.println();
+	    
+	}
+	}
+}
+     * 
+    * * 
+   * * * 
+  * * * * 
+ * * * * * 
+* * * * * * 
+**************************************************gfg-17*********************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	int i;
+	int j;
+	for(i=1;i<=n;i++){
+	    for(j=1;j<i;j++){
+	       System.out.print(" ");
+	    }
+	    for(j=i;j<=n;j++){
+	       System.out.print(j+" "); 
+	    }
+	    System.out.println();
+	    
+	}
+	}
+}
+
+1 2 3 4 5 6 
+ 2 3 4 5 6 
+  3 4 5 6 
+   4 5 6 
+    5 6 
+     6 
+*****************************Floyd pattern -2*****************************************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	for(int i=1;i<=n;i++){
+	    int num=i;
+	    int diff=n-1;
+	  for(int j=1;j<=i;j++){
+	      System.out.print(num+" ");
+	      num=num+diff;
+	      diff--;
+	  }
+	      System.out.println();
+	}
+	  
+	
+		
+	}
+}
+
+1 
+2 6 
+3 7 10 
+4 8 11 13 
+5 9 12 14 15 
+***************************************pascal Triangle*********************************************
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+		 for (int i = 1; i <= n; i++) {
+            for (int j = 0; j <= n - i; j++) {
+
+                // for left spacing
+                System.out.print(" ");
+            }
+
+            // used to represent x(i, k)
+            int x = 1;
+            for (int k = 1; k <= i; k++) {
+
+                // The first value in a line is always 1
+                System.out.print(x + " ");
+                x = x * (i - k) / k;
+            }
+            System.out.println();
+        }
+    }
+
+}
+
+    1 
+   1 1 
+  1 2 1 
+ 1 3 3 1 

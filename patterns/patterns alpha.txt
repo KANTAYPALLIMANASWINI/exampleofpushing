@@ -1,0 +1,38 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	for(int i=1;i<=n;i++){
+	    char ch='A';
+	    for(int j=1;j<=i;j++){
+	        System.out.print(ch);
+	        ch++;
+	    }
+	    ch--;
+	    ch--;
+	    for(int j=1;j<i;j++){
+	        System.out.print(ch);
+	        ch--;
+	    }
+	   System.out.println();
+	}
+		
+	}
+}    
+A
+ABA
+ABCBA
+ABCDCBA
+ABCDEDCBA
+
+
+
+1.what is python?
+2.why Python?
+3.variables and Data Types
+4.Operators and Arithmetic operators
+5.Basic Programs
+6.IF conditions and loops
+
